@@ -1,0 +1,10 @@
+{
+  "name": "SchedMate — Smart Academic & COR Schedule Assistant",
+  "short_name": "SchedMate",
+  "description": "Your Personal Academic Companion",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "icons": []
+}
